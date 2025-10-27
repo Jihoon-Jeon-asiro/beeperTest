@@ -45,3 +45,7 @@ Route::get('/auth/slack/callback', function () {
     // 혹은 특정 스킴으로 리디렉션하여 토큰을 전달합니다.
     return redirect('myapp://auth/success'); // 예시 스킴
 });
+
+Route::get('/', function () {
+    return view('test');
+});
